@@ -1,0 +1,55 @@
+{
+  "name": "doh-dns-security-records-mcp",
+  "version": "1.0.0",
+  "description": "Live DNS-over-HTTPS (DoH) security and record inspection via Google Public DNS and Cloudflare for SPF, DMARC, DNSSEC, MX mail servers, and TXT verification over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/doh-dns-security-records-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/doh-dns-security-records-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/doh-dns-security-records-mcp/",
+  "bin": {
+    "doh-dns-security-records-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "dns",
+    "doh",
+    "dnssec",
+    "spf",
+    "dmarc",
+    "appsec",
+    "email-security",
+    "cloudflare-workers"
+  ]
+}

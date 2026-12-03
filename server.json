@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/doh-dns-security-records-mcp",
+  "title": "DoH DNS Security Records MCP",
+  "description": "Live DNS-over-HTTPS record lookup, SPF/DMARC email auth, DNSSEC status, MX, and TXT records.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/doh-dns-security-records-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/doh-dns-security-records-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doh-dns-security-records-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
